@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#f5f5f7">
   <title>Tims Prod — Tous les liens</title>
-  <meta name="description" content="La musique et les livres de Tims Prod : Spotify, Un peu de soleil c'est pas la Lune, Mondes Mystiques, Les histoires de Raina.">
+  <meta name="description" content="La musique et les livres de Tims Prod : Spotify, Un peu de soleil c'est pas la Lune, Mondes Mystiques, Les histoires de Raina, Le Monde Après Nous, Pas assez de temps.">
   <meta property="og:title" content="Tims Prod — Tous les liens">
   <meta property="og:description" content="La musique et les livres de Tims Prod.">
+  <meta property="og:image" content="https://timarsicoper01210-arch.github.io/tims-prod-site/livres/tous-les-livres.jpg">
   <style>
     :root{--paper:#f5f5f7;--ink:#171719;--muted:#77777c;--line:#e3e3e8;--accent:#7358df;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",sans-serif}
     *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}
@@ -20,6 +21,12 @@
     a.card:hover,a.card:focus-visible{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px #7358df22}
     .t{font-weight:650;font-size:16px}.s{color:var(--muted);font-size:13px}
     a.main{background:var(--ink);color:#fff;border-color:var(--ink)}a.main .s{color:#c9c9cf}
+    .hero{width:100%;border-radius:16px;display:block;margin-top:6px}
+    a.livre{grid-template-columns:76px 1fr;align-items:center;column-gap:14px;padding:12px 14px}
+    a.livre img,div.livre img{width:76px;height:auto;border-radius:4px;box-shadow:0 4px 12px #0003;}
+    .txt{display:grid;gap:4px}
+    div.livre{display:grid;grid-template-columns:76px 1fr;align-items:center;column-gap:14px;background:#fff;border:1px dashed var(--line);border-radius:16px;padding:12px 14px}
+    .new{color:var(--accent);font-weight:700}
     footer{text-align:center;color:var(--muted);font-size:12px;margin-top:18px}
   </style>
 </head>
@@ -31,11 +38,14 @@
   <a class="card main" href="https://open.spotify.com/artist/2Vwm2dr5UYd6VO1owaf0So" rel="noopener"><span class="t">Écouter Tims Prod sur Spotify</span><span class="s">Tous les sons, aussi sur Apple Music, Deezer et les autres plateformes</span></a>
 
   <h2>Livres</h2>
-  <a class="card" href="https://www.amazon.fr/dp/B0HQZZ1BZ5" rel="noopener"><span class="t">Un peu de soleil, c'est pas la Lune</span><span class="s">Une histoire vraie · papier couleur avec mandalas à colorier 12,99 € · Kindle 6,99 €</span></a>
-  <a class="card" href="https://www.amazon.fr/dp/B0HNXGFXS4" rel="noopener"><span class="t">Mondes Mystiques · Tome 1</span><span class="s">54 mandalas tatouage à colorier · 12,99 €</span></a>
-  <a class="card" href="https://www.amazon.fr/dp/B0HNXJH7XS" rel="noopener"><span class="t">Mondes Mystiques · Tome 2</span><span class="s">54 mandalas tatouage à colorier · 12,99 €</span></a>
-  <a class="card" href="https://www.amazon.fr/dp/B0HR1814X4" rel="noopener"><span class="t">Pas assez de temps · nouveau</span><span class="s">Précommande Kindle 6,99 € · sortie le 2 janvier 2027, avec sa chanson offerte</span></a>
-  <a class="card" href="https://www.amazon.fr/dp/B0HQZH7KRB" rel="noopener"><span class="t">Les histoires de Raina</span><span class="s">32 histoires de chats à lire et à colorier · 10,99 €</span></a>
+  <img class="hero" src="livres/tous-les-livres.jpg" alt="Les livres de Tims Prod">
+  <a class="card livre" href="https://www.amazon.fr/dp/B0HT8TFQBS" rel="noopener"><img src="livres/origines-de-la-fin.jpg" alt="Couverture : Le Monde Après Nous, Les origines de la fin" loading="lazy"><span class="txt"><span class="t">Le Monde Après Nous · Les origines de la fin</span><span class="s"><span class="new">Nouveau</span> · le roman illustré : avant les ruines, un robot choisit de sauver une enfant · 12,99 €</span></span></a>
+  <a class="card livre" href="https://www.amazon.fr/dp/B0HR1814X4" rel="noopener"><img src="livres/pas-assez-de-temps.jpg" alt="Couverture : Pas assez de temps" loading="lazy"><span class="txt"><span class="t">Pas assez de temps</span><span class="s">Précommande Kindle 6,99 € · sortie le 2 janvier 2027, avec sa chanson offerte</span></span></a>
+  <a class="card livre" href="https://www.amazon.fr/dp/B0HQZZ1BZ5" rel="noopener"><img src="livres/soleil.jpg" alt="Couverture : Un peu de soleil, c'est pas la Lune" loading="lazy"><span class="txt"><span class="t">Un peu de soleil, c'est pas la Lune</span><span class="s">Une histoire vraie · papier couleur avec mandalas à colorier 12,99 € · Kindle 6,99 €</span></span></a>
+  <a class="card livre" href="https://www.amazon.fr/dp/B0HQZH7KRB" rel="noopener"><img src="livres/raina.jpg" alt="Couverture : Les histoires de Raina" loading="lazy"><span class="txt"><span class="t">Les histoires de Raina</span><span class="s">32 histoires de chats à lire et à colorier · 10,99 €</span></span></a>
+  <a class="card livre" href="https://www.amazon.fr/dp/B0HNXGFXS4" rel="noopener"><img src="livres/mondes-1.jpg" alt="Couverture : Mondes Mystiques tome 1" loading="lazy"><span class="txt"><span class="t">Mondes Mystiques · Tome 1</span><span class="s">54 mandalas tatouage à colorier · 12,99 €</span></span></a>
+  <a class="card livre" href="https://www.amazon.fr/dp/B0HNXJH7XS" rel="noopener"><img src="livres/mondes-2.jpg" alt="Couverture : Mondes Mystiques tome 2" loading="lazy"><span class="txt"><span class="t">Mondes Mystiques · Tome 2</span><span class="s">54 mandalas tatouage à colorier · 12,99 €</span></span></a>
+  <div class="livre"><img src="livres/on-m-a-deja-tue.jpg" alt="Couverture : On m'a déjà tué" loading="lazy"><span class="txt"><span class="t">On m'a déjà tué · bientôt</span><span class="s">Le livre de la chanson, en relecture chez Amazon · la chanson sort le 2 décembre</span></span></div>
 
   <footer><a href="./">Tims Prod Radio</a></footer>
 </main>
